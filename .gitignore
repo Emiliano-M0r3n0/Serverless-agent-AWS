@@ -1,0 +1,14 @@
+cat << 'EOF' > .gitignore
+# Dependencias y compilados
+node_modules/
+.aws-sam/
+
+# Configuración del entorno de desarrollo / taller
+.agents/
+.claude/
+skills-lock.json
+
+# Archivos de entorno y logs
+.env
+*.log
+EOF
