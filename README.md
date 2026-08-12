@@ -93,7 +93,7 @@ Desarrollado durante un workshop práctico de AWS, el agente simula a un asisten
 
 ### 1. Clonar el repositorio e instalar dependencias
 ```bash
-git clone https://github.com/tu-usuario/Serverless-agent-AWS.git
+git clone https://github.com/Emiliano-M0r3n0/Serverless-agent-AWS
 cd Serverless-agent-AWS
 npm install
 ```
